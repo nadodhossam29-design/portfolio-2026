@@ -152,11 +152,7 @@ const DATA = {
     { id: "numerical", title: "Numerical Methods Suite", stack: "C++ / Qt / QMake", kind: { en: "Coursework project", ar: "مشروع دراسة" },
       img: "assets/project-numerical.webp", repo: "https://github.com/nadodhossam29-design/First-project-for-the-college",
       desc: { en: "A desktop coursework project with a pink graphical interface for numerical methods: root finding (Bisection, False Position, Simple Fixed Point, Newton-Raphson, Secant) and linear equations (Cramer's Rule, Gaussian Elimination, Gauss-Jordan, LU Decomposition), with iteration tables and step-by-step results.",
-              ar: "مشروع دراسة سطح مكتب بواجهة رسومية وردية للطرق العددية: إيجاد الجذور (التنصيف، الوضع الخاطئ، النقطة الثابتة، نيوتن-رافسون، القاطع) وحل المعادلات الخطية (كريمر، الحذف الجاوسي، جاوس-جوردان، LU)، مع جداول التكرار والنتائج خطوة بخطوة." } },
-    { id: "learning", title: "Flutter Learning Repository", stack: "Flutter / Dart", kind: { en: "Learning repository", ar: "مستودع تعلّم" },
-      img: null, repo: "https://github.com/nadodhossam29-design/Learning-Flutter", wide: true,
-      desc: { en: "Practice exercises and experiments from my ongoing Flutter learning. This is a learning repository, not a claim of production-level experience.",
-              ar: "تمارين وتجارب من رحلة تعلّمي المستمرة لـ Flutter. هذا مستودع للتعلّم وليس ادعاءً بخبرة إنتاجية." } }
+              ar: "مشروع دراسة سطح مكتب بواجهة رسومية وردية للطرق العددية: إيجاد الجذور (التنصيف، الوضع الخاطئ، النقطة الثابتة، نيوتن-رافسون، القاطع) وحل المعادلات الخطية (كريمر، الحذف الجاوسي، جاوس-جوردان، LU)، مع جداول التكرار والنتائج خطوة بخطوة." } }
   ],
 
   timeline: [
